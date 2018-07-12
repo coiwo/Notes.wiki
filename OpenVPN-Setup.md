@@ -35,7 +35,7 @@ Other settings refer to the link in reference.
 Openvpn server.ovpn
 
 ## On client:
-7.	Start the client:
+### 1.	Start the client:
 1)	On the client machine, download and install openvpn desktop client
 2)	Copy the client.ovpn and its related key onto the client machine.
 3)	Modify the client config file client.ovpn with updated key/certs etc directory info.
