@@ -1,4 +1,5 @@
 Welcome to the Notes wiki!
+This section is for OpenVPN setup:
 Procedure:
 Have a server, and a client machine.
 
